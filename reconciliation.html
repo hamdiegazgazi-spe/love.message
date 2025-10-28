@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>Reconciliation Journey 💖</title>
+<style>
+body {
+  font-family:sans-serif;
+  background: linear-gradient(to bottom,#ffdde1,#ff9aa2);
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  min-height:100vh;
+  text-align:center;
+  padding:20px;
+  margin:0;
+}
+button {
+  padding:12px 20px;
+  font-size:18px;
+  margin:10px;
+  border:none;
+  border-radius:10px;
+  background:#ff6f91;
+  color:white;
+  cursor:pointer;
+}
+button:hover{background:#ff4b69;}
+.step, #finalMessage, .hintText{display:none;margin-top:20px;font-size:22px;color:#fff;}
+input{padding:10px;font-size:18px;border-radius:8px;border:none;margin-top:10px;}
+</style>
+</head>
+<body>
+
+<h1>Reconciliation Journey 💖</h1>
+<p>Are you ready to discover my secret message?</p>
+<button onclick="showStep(1)">Start the journey</button>
+
+<!--Audio elemen-->
+<audio id="bgMusic" src="https://voca.ro/1mv2wkreuooU" autoplay loop></audio>
+
+
+<!-- Step 1-->
+<div class="step" id="step1">
+<p>Puzzle 1: Chno kant secret word dialna wla wahd lklma katresume koulchi🙂</p>
+<input type="text" id="answer1" placeholder="Type your answer">
+<br>
+<button onclick="checkAnswer(1)">Check</button>
+<button onclick="showHint(1)">Hint</button>
+<p class="hintText" id="hint1">Hint: Distances</p>
+</div>
+
+<!-- Step 2 -->
+<div class="step" id="step2">
+<p>Puzzle 2:Katchofni tbdlt 3lik?</p>
+<input type="text" id="answer2" placeholder="Type your answer">
+<br>
+<button onclick="checkAnswer(2)">Check</button>
+<button onclick="showHint(2)">Mt2kda hajar?</button>
+<p class="hintText" id="hint2">Hint: Ghir chof o kan lmima lhaja hamida😅</p>
+</div>
+
+<!-- Step 3 -->
+<div class="step" id="step3">
+<p>Puzzle 3: Imta bdina lhdra officiellement</p>
+<input type="text" id="answer3" placeholder="Type your answer">
+<br>
+<button onclick="checkAnswer(3)">Check</button>
+<button onclick="showHint(3)">Gha bla matfkr tchof hna</button>
+<p class="hintText" id="hint3">Hint :la walo ghir chofi fin tlqay hadi.Hint sghir howa dir JJ-MM-AAAA</p>
+</div>
+
+<!-- Step 4 -->
+<div class="step" id="step4">
+<p>Puzzle 4: 5x6 😁</p>
+<input type="text" id="answer4" placeholder="Type your answer">
+<br>
+<button onclick="checkAnswer(4)">Check</button>
+<button onclick="showHint(4)">Hint</button>
+<p class="hintText" id="hint4">Hint: Majatch bnt med tghlt fhadi awla la habibati mohim ma3lina had zen kan kaml mqlq 3lia walo wach ysmh lia?Bini w bink gol Ah msamhak bach tkml😗</p>
+</div>
+
+<!-- Step 5 -->
+<div class="step" id="step5">
+<p>Puzzle 5: Katiqi fia?😐</p>
+<input type="text" id="answer5" placeholder="Type your answer">
+<br>
+<button onclick="checkAnswer(5)">Check</button>
+<button onclick="showHint(5)">Empty</button>
+</div>
+
+<!-- Step 6 -->
+<div class="step" id="step6">
+<p>Puzzle 6: Had l3bd li qdamk ystahl forsa yslh lghalat dialo o tsmhi lih wakha trop tard?</p>
+<input type="text" id="answer6" placeholder="Type your answer">
+<br>
+<button onclick="checkAnswer(6)">Check</button>
+<button onclick="showHint(6)">Ghir chof w kan</button>
+<p class="hintText" id="hint6">Hint: Ah ystahl😗.lah yrdi 3la bnti</p>
+</div>
+
+<!-- Step 7 -->
+<div class="step" id="step7">
+<p>Puzzle 7: Katchofi rask mrtaha o nti m3aya?</p>
+<input type="text" id="answer7" placeholder="Type your answer">
+<br>
+<button onclick="checkAnswer(7)">Check</button>
+<button onclick="showHint(7)">Salam</button>
+<p class="hintText" id="hint7">Hint:Katsna chi haja wla. Ktbi ktbi Ah o zidi hadchi mafihch lhdra😌</p>
+</div>
+
+<!-- Step 8 -->
+<div class="step" id="step8">
+<p>Puzzle 8:Nt2kd mra khra wach katiqi fia hajar?</p>
+<input type="text" id="answer8" placeholder="Type your answer">
+<br>
+<button onclick="checkAnswer(8)">Check</button>
+<button onclick="showHint(8)">Gha sbri m3aya</button>
+<p class="hintText" id="hint8">Hint: Kaygolk khayr lkalam ma 9ala wa dal😇.</p>
+</div>
+
+<!-- Step 9 -->
+<div class="step" id="step9">
+<p>Puzzle 9: Ntmna mankouch tqlt 3lik wla tqlt 3lik?</p> 
+<input type="text" id="answer9" placeholder="Type your answer">
+<br>
+<button onclick="checkAnswer(9)">Check</button>
+<button onclick="showHint(9)">Waaayli 3la tqlt 3lik hajar ewa la</button>
+<p class="hintText" id="hint9">Hint: 3ad rani nqst 3arfk katmli dghya.--> La rak wld dar</p>
+</div>
+
+
+
+<!-- الرسالة النهائية -->
+<div id="finalMessage">
+<p>Smhili 3la hadchi li wq3 hajar 😔</p>
+<p>Kanbghik o kantmna tsmhli ahajar❤️khti ana msta3d ntbdl o ndir ay haja 3la wdk ghir kouni mrtaha lia hajar wlah akhti makanqd nchofk hk o ana aktar kay3rfk kch kathsi wakha thawl matbyn lia walo ana 3arf smhili hajar o 3tini forsa nslh biha ghalat diali</p>
+<img src="https://postimg.cc/CZPgZ7qh" width="300" alt="❤️">
+<audio src="https://voca.ro/1mv2wkreuooU" autoplay loop></audio>
+</div>
+
+<script>
+function showStep(n){
+    document.getElementById('step'+n).style.display='block';
+}
+
+// إظهار Hint
+function showHint(n){
+    document.getElementById('hint'+n).style.display='block';
+}
+
+// التحقق من الإجابة
+// التحقق الذكي من الإجابة
+function checkAnswer(n){
+    let input = document.getElementById('answer'+n).value
+        .trim()                // إزالة المسافات الزائدة
+        .toLowerCase()         // تحويل كل شيء لأحرف صغيرة
+        .replace(/[.,!?؛،]/g, ""); // إزالة الرموز الشائعة
+
+    let correct = "";
+    // الإجابات الصحيحة (كلها أحرف صغيرة)
+    if(n===1) correct="dmuleom";
+    if(n===2) correct="la";
+    if(n===3) correct="02-09-2020";
+    if(n===4) correct="ah msamhak";
+    if(n===5) correct="ah";
+    if(n===6) correct="ah ystahl";
+    if(n===7) correct="ah";
+    if(n===8) correct="ah";
+    if(n===9) correct="la rak wld dar";
+
+    // نفس المعالجة على الإجابة الصحيحة
+    correct = correct.trim().toLowerCase().replace(/[.,!?؛،]/g, "");
+
+    if(input === correct){
+        document.getElementById('step'+n).style.display='none';
+        if(n < 9){
+            document.getElementById('step'+(n+1)).style.display='block';
+        } else {
+            document.getElementById('finalMessage').style.display='block';
+            alert("Well done! The final message is ready 💖");
+        }
+    } else {
+        alert("Try again 😉");
+    }
+}
+function showStep(n){
+    // السماح بتشغيل الصوت بعد أول تفاعل
+    const music = document.getElementById("bgMusic");
+    music.play().catch(() => {
+        console.log("Autoplay blocked, waiting for user interaction.");
+    });
+
+    document.getElementById('step'+n).style.display='block';
+}
+
+
+
+</script>
+
+</body>
+</html>
